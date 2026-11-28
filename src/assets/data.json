@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "full_name": "Budi Santoso",
+    "email": "budi.santoso@example.com",
+    "phone": "+62-800-0000-0001",
+    "national_id": "0000000000000001",
+    "date_of_birth": "1990-01-15",
+    "address": "Jl. Contoh No. 1, Yogyakarta, Indonesia",
+    "credit_card": {
+      "number": "4111111111111111",
+      "expiry": "12/30",
+      "cvv": "000"
+    },
+    "bank_account": "0000000001",
+    "password_hash": "$2b$12$DUMMYHASHDUMMYHASHDUMMYHASHDUMMYHASH000001",
+    "api_key": "sk_test_dummy_0000000000000001"
+  },
+  {
+    "id": 2,
+    "full_name": "Siti Rahmawati",
+    "email": "siti.rahmawati@example.com",
+    "phone": "+62-800-0000-0002",
+    "national_id": "0000000000000002",
+    "date_of_birth": "1988-05-22",
+    "address": "Jl. Contoh No. 2, Jakarta, Indonesia",
+    "credit_card": {
+      "number": "5555555555554444",
+      "expiry": "11/29",
+      "cvv": "000"
+    },
+    "bank_account": "0000000002",
+    "password_hash": "$2b$12$DUMMYHASHDUMMYHASHDUMMYHASHDUMMYHASH000002",
+    "api_key": "sk_test_dummy_0000000000000002"
+  },
+  {
+    "id": 3,
+    "full_name": "Agus Pratama",
+    "email": "agus.pratama@example.com",
+    "phone": "+62-800-0000-0003",
+    "national_id": "0000000000000003",
+    "date_of_birth": "1995-09-03",
+    "address": "Jl. Contoh No. 3, Bandung, Indonesia",
+    "credit_card": {
+      "number": "378282246310005",
+      "expiry": "08/28",
+      "cvv": "0000"
+    },
+    "bank_account": "0000000003",
+    "password_hash": "$2b$12$DUMMYHASHDUMMYHASHDUMMYHASHDUMMYHASH000003",
+    "api_key": "sk_test_dummy_0000000000000003"
+  },
+  {
+    "id": 4,
+    "full_name": "Dewi Lestari",
+    "email": "dewi.lestari@example.com",
+    "phone": "+62-800-0000-0004",
+    "national_id": "0000000000000004",
+    "date_of_birth": "1992-12-30",
+    "address": "Jl. Contoh No. 4, Surabaya, Indonesia",
+    "credit_card": {
+      "number": "6011111111111117",
+      "expiry": "03/31",
+      "cvv": "000"
+    },
+    "bank_account": "0000000004",
+    "password_hash": "$2b$12$DUMMYHASHDUMMYHASHDUMMYHASHDUMMYHASH000004",
+    "api_key": "sk_test_dummy_0000000000000004"
+  },
+  {
+    "id": 5,
+    "full_name": "Rizky Hidayat",
+    "email": "rizky.hidayat@example.com",
+    "phone": "+62-800-0000-0005",
+    "national_id": "0000000000000005",
+    "date_of_birth": "1985-07-11",
+    "address": "Jl. Contoh No. 5, Medan, Indonesia",
+    "credit_card": {
+      "number": "3530111333300000",
+      "expiry": "06/27",
+      "cvv": "000"
+    },
+    "bank_account": "0000000005",
+    "password_hash": "$2b$12$DUMMYHASHDUMMYHASHDUMMYHASHDUMMYHASH000005",
+    "api_key": "sk_test_dummy_0000000000000005"
+  }
+]
